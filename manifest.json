@@ -1,0 +1,14 @@
+{
+  "name": "Phat-Craft Survival",
+  "short_name": "Phat-Craft",
+  "description": "A pixel-art crafting & survival adventure",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0d1a0d",
+  "theme_color": "#0d1a0d",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

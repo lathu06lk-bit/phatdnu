@@ -1,0 +1,6 @@
+{
+  "name": "Phat-Craft",
+  "description": "A pixel-art crafting & survival adventure",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
